@@ -1,0 +1,17 @@
+<resources>
+    <!-- Base application theme. -->
+    <style name="Base.Theme.MiniAndroidApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+        <item name="colorPrimary">@color/dark_blue_app</item>
+        <item name="colorSecondary">@color/dark_blue_app</item>
+    </style>
+    <style name="shapeHighlightMovieCard">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopRight">@dimen/_14sdp</item>
+        <item name="cornerSizeTopLeft">@dimen/_14sdp</item>
+        <item name="cornerSizeBottomRight">@dimen/_14sdp</item>
+        <item name="cornerSizeBottomLeft">@dimen/_14sdp</item>
+    </style>
+    <style name="Theme.MiniAndroidApp" parent="Base.Theme.MiniAndroidApp" />
+</resources>

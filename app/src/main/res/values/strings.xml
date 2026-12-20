@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">MiniAndroidApp</string>
+    <string name="menu_home">Dashboard</string>
+    <string name="menu_bookmark">Bookmark</string>
+    <string name="menu_logout">Logout</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="label_dashboard">Dashboard</string>
+    <string name="label_logout">Logout</string>
+    <string name="label_exit">Exit</string>
+    <string name="label_bookmark">Bookmark</string>
+    <string name="label_login">Login</string>
+    <string name="label_username">Username</string>
+    <string name="label_password">Password</string>
+    <string name="label_enter">Enter</string>
+    <string name="field_username_must_not_empty">Field username cannot be empty!</string>
+    <string name="field_password_must_not_empty">Field password cannot be empty!</string>
+    <string name="label_empty_data">Looks like your data is empty. Go ahead and pick your favorite post!</string>
+    <string name="label_error_view">Oops, something went wrong! Please hang on a moment and try again.</string>
+    <string name="welcome_user">Hai, %1$s!</string>
+</resources>
